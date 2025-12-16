@@ -1,7 +1,7 @@
 # Hi 👋, I'm Navyashree
 
 I'm an Engineering Student passionate about building and learning new technologies. <br>
-Currently enhancing my skills in the **MERN Stack**.
+Currently enhancing my skills in the **Java Full Stack**.
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=R-Navyashree&label=Profile%20views&color=0e75b6&style=flat" alt="R-Navyashree" />
 </p>

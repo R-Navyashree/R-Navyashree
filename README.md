@@ -1,8 +1,7 @@
 <div align="center">
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&text=NAVYASHREE%20R&fontSize=55&color=0:020617,50:082F49,100:0284C7&stroke=00E5FF&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=JAVA%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEERING%20ENTHUSIAST&descSize=15&descAlignY=65"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Hello%2C+World!+I'm+Navyashree.;Java+%7C+SQL+%7C+Spring+Boot;Building+Projects+That+Solve+Problems.;Learning.+Building.+Improving." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Java+%7C+SQL+%7C+Spring+Boot;Building+Projects+That+Solve+Problems.;Learning.+Building.+Improving." />
 
 <br/>
 
